@@ -1,0 +1,1579 @@
+{
+ "GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 6,
+     "extensions": [
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "APm3MWbXfMMKAWgsDVnxcAGbLjvRxubPu1A8a5SA2kbJ",
+        "metadataAddress": "GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr"
+       }
+      },
+      {
+       "extension": "mintCloseAuthority",
+       "state": {
+        "closeAuthority": "APm3MWbXfMMKAWgsDVnxcAGbLjvRxubPu1A8a5SA2kbJ"
+       }
+      },
+      {
+       "extension": "transferHook",
+       "state": {
+        "authority": "APm3MWbXfMMKAWgsDVnxcAGbLjvRxubPu1A8a5SA2kbJ",
+        "programId": "FsE8mCJyvgMzqJbfHbJQm3iuf3cRZC6n2vZi1Q8rQCy2"
+       }
+      },
+      {
+       "extension": "permanentDelegate",
+       "state": {
+        "delegate": "APm3MWbXfMMKAWgsDVnxcAGbLjvRxubPu1A8a5SA2kbJ"
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
+        "name": "BlackRock USD Institutional Digital Liquidity Fund",
+        "symbol": "BUIDL",
+        "updateAuthority": "APm3MWbXfMMKAWgsDVnxcAGbLjvRxubPu1A8a5SA2kbJ",
+        "uri": "https://metadata.securitize.io/buidl.json"
+       }
+      }
+     ],
+     "freezeAuthority": "APm3MWbXfMMKAWgsDVnxcAGbLjvRxubPu1A8a5SA2kbJ",
+     "isInitialized": true,
+     "mintAuthority": "APm3MWbXfMMKAWgsDVnxcAGbLjvRxubPu1A8a5SA2kbJ",
+     "supply": "374475890390000"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 554
+  },
+  "executable": false,
+  "lamports": 4746720,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 554
+ },
+ "A1KLoBrKBde8Ty9qtNQUtq3C2ortoC3u7twggz7sEto6": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 6,
+     "freezeAuthority": "51QVCuHfL1FeNjd8BDeffCKhCcAYoULnVB3yjNhShiuK",
+     "isInitialized": true,
+     "mintAuthority": "8n2uiRUd1A9NN78PKESkJe6k6zMqtKCZh3MrK1j9qkB1",
+     "supply": "6683548368190"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token",
+   "space": 82
+  },
+  "executable": false,
+  "lamports": 1701600,
+  "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+  "rentEpoch": 18446744073709551615,
+  "space": 82
+ },
+ "CCz3SGVziFeLYk2xfEstkiqJfYkjaSWb2GCABYsVcjo2": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 6,
+     "extensions": [
+      {
+       "extension": "defaultAccountState",
+       "state": {
+        "accountState": "frozen"
+       }
+      },
+      {
+       "extension": "permanentDelegate",
+       "state": {
+        "delegate": "2Yq4T3mPNfjtEyTxSbRjRKqLf1pwbTasuCQrWe6QpM7x"
+       }
+      },
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "EfkJFKtVcpo8sgQGWLoaYcutxNdmqed81wdCcpn7egdz",
+        "metadataAddress": "CCz3SGVziFeLYk2xfEstkiqJfYkjaSWb2GCABYsVcjo2"
+       }
+      },
+      {
+       "extension": "scaledUiAmountConfig",
+       "state": {
+        "authority": "EfkJFKtVcpo8sgQGWLoaYcutxNdmqed81wdCcpn7egdz",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "CCz3SGVziFeLYk2xfEstkiqJfYkjaSWb2GCABYsVcjo2",
+        "name": "Invesco Short Duration US Government Securities Fund",
+        "symbol": "USTB",
+        "updateAuthority": "EfkJFKtVcpo8sgQGWLoaYcutxNdmqed81wdCcpn7egdz",
+        "uri": "https://api.superstate.com/v1/instruments/1/solana/token-metadata"
+       }
+      }
+     ],
+     "freezeAuthority": "2Yq4T3mPNfjtEyTxSbRjRKqLf1pwbTasuCQrWe6QpM7x",
+     "isInitialized": true,
+     "mintAuthority": "EfkJFKtVcpo8sgQGWLoaYcutxNdmqed81wdCcpn7egdz",
+     "supply": "66241407626"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 540
+  },
+  "executable": false,
+  "lamports": 7005240,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 540
+ },
+ "5Tu84fKBpe9vfXeotjvfvWdWbAjy3hqsExvuHgFqFxA1": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 9,
+     "extensions": [
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "5Tu84fKBpe9vfXeotjvfvWdWbAjy3hqsExvuHgFqFxA1",
+        "metadataAddress": "5Tu84fKBpe9vfXeotjvfvWdWbAjy3hqsExvuHgFqFxA1"
+       }
+      },
+      {
+       "extension": "transferHook",
+       "state": {
+        "authority": "5Tu84fKBpe9vfXeotjvfvWdWbAjy3hqsExvuHgFqFxA1",
+        "programId": "huk3EPrNreTdUUjVKVkGSGKF1WC4P9BiUKBkn2kFWnP"
+       }
+      },
+      {
+       "extension": "permanentDelegate",
+       "state": {
+        "delegate": "5Tu84fKBpe9vfXeotjvfvWdWbAjy3hqsExvuHgFqFxA1"
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "5Tu84fKBpe9vfXeotjvfvWdWbAjy3hqsExvuHgFqFxA1",
+        "name": "BENJI",
+        "symbol": "BENJI",
+        "updateAuthority": "5Tu84fKBpe9vfXeotjvfvWdWbAjy3hqsExvuHgFqFxA1",
+        "uri": "https://ipfs.io/ipfs/bafkreidud5dh37g5qhcumjchgn6omv52ecjhsdqbtzm7bfqkqumeidowh4"
+       }
+      }
+     ],
+     "freezeAuthority": "5Tu84fKBpe9vfXeotjvfvWdWbAjy3hqsExvuHgFqFxA1",
+     "isInitialized": true,
+     "mintAuthority": "5Tu84fKBpe9vfXeotjvfvWdWbAjy3hqsExvuHgFqFxA1",
+     "supply": "512689686853625"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 512
+  },
+  "executable": false,
+  "lamports": 4454400,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 512
+ },
+ "EEy57xbaLcUrN1HXj2vz8VWxeWFK1eZQZo4aWbrondo": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 9,
+     "extensions": [
+      {
+       "extension": "scaledUiAmountConfig",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0234770109389664",
+        "newMultiplier": "1.0234770109389664",
+        "newMultiplierEffectiveTimestamp": 1796087045
+       }
+      },
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "metadataAddress": "EEy57xbaLcUrN1HXj2vz8VWxeWFK1eZQZo4aWbrondo"
+       }
+      },
+      {
+       "extension": "pausableConfig",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "paused": false
+       }
+      },
+      {
+       "extension": "defaultAccountState",
+       "state": {
+        "accountState": "initialized"
+       }
+      },
+      {
+       "extension": "confidentialTransferMint",
+       "state": {
+        "auditorElgamalPubkey": null,
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "autoApproveNewAccounts": false
+       }
+      },
+      {
+       "extension": "transferHook",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "programId": null
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "EEy57xbaLcUrN1HXj2vz8VWxeWFK1eZQZo4aWbrondo",
+        "name": "iShares 1-3 Year Treasury Bond ETF (Ondo Tokenized)",
+        "symbol": "SHYon",
+        "updateAuthority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "uri": "https://app.ondo.finance/api/v2/assets/SHYon/sol_metadata.json"
+       }
+      }
+     ],
+     "freezeAuthority": "Chm9dcASBc9C54FGxcSRGv9qC998TueQqr5XzGZkEVCc",
+     "isInitialized": true,
+     "mintAuthority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+     "supply": "12758033089"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 675
+  },
+  "executable": false,
+  "lamports": 5588880,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 675
+ },
+ "KaSLSWByKy6b9FrCYXPEJoHmLpuFZtTCJk1F1Z9ondo": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 9,
+     "extensions": [
+      {
+       "extension": "scaledUiAmountConfig",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.05674564983064",
+        "newMultiplier": "1.05674564983064",
+        "newMultiplierEffectiveTimestamp": 1796087045
+       }
+      },
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "metadataAddress": "KaSLSWByKy6b9FrCYXPEJoHmLpuFZtTCJk1F1Z9ondo"
+       }
+      },
+      {
+       "extension": "pausableConfig",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "paused": false
+       }
+      },
+      {
+       "extension": "defaultAccountState",
+       "state": {
+        "accountState": "initialized"
+       }
+      },
+      {
+       "extension": "confidentialTransferMint",
+       "state": {
+        "auditorElgamalPubkey": null,
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "autoApproveNewAccounts": false
+       }
+      },
+      {
+       "extension": "transferHook",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "programId": null
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "KaSLSWByKy6b9FrCYXPEJoHmLpuFZtTCJk1F1Z9ondo",
+        "name": "iShares 20+ Year Treasury Bond ETF (Ondo Tokenized)",
+        "symbol": "TLTon",
+        "updateAuthority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "uri": "https://app.ondo.finance/api/v2/assets/TLTon/sol_metadata.json"
+       }
+      }
+     ],
+     "freezeAuthority": "51QVCuHfL1FeNjd8BDeffCKhCcAYoULnVB3yjNhShiuK",
+     "isInitialized": true,
+     "mintAuthority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+     "supply": "1666913851762"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 675
+  },
+  "executable": false,
+  "lamports": 5588880,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 675
+ },
+ "123mYEnRLM2LLYsJW3K6oyYh8uP1fngj732iG638ondo": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 9,
+     "extensions": [
+      {
+       "extension": "scaledUiAmountConfig",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0039083015136119",
+        "newMultiplier": "1.0039083015136119",
+        "newMultiplierEffectiveTimestamp": 1794445444
+       }
+      },
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "metadataAddress": "123mYEnRLM2LLYsJW3K6oyYh8uP1fngj732iG638ondo"
+       }
+      },
+      {
+       "extension": "pausableConfig",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "paused": false
+       }
+      },
+      {
+       "extension": "defaultAccountState",
+       "state": {
+        "accountState": "initialized"
+       }
+      },
+      {
+       "extension": "confidentialTransferMint",
+       "state": {
+        "auditorElgamalPubkey": null,
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "autoApproveNewAccounts": false
+       }
+      },
+      {
+       "extension": "transferHook",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "programId": null
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "123mYEnRLM2LLYsJW3K6oyYh8uP1fngj732iG638ondo",
+        "name": "Apple (Ondo Tokenized)",
+        "symbol": "AAPLon",
+        "updateAuthority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "uri": "https://app.ondo.finance/api/v2/assets/AAPLon/sol_metadata.json"
+       }
+      }
+     ],
+     "freezeAuthority": "51QVCuHfL1FeNjd8BDeffCKhCcAYoULnVB3yjNhShiuK",
+     "isInitialized": true,
+     "mintAuthority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+     "supply": "1480719770984"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 648
+  },
+  "executable": false,
+  "lamports": 5400960,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 648
+ },
+ "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 8,
+     "extensions": [
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "metadataAddress": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp"
+       }
+      },
+      {
+       "extension": "permanentDelegate",
+       "state": {
+        "delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq"
+       }
+      },
+      {
+       "extension": "defaultAccountState",
+       "state": {
+        "accountState": "initialized"
+       }
+      },
+      {
+       "extension": "scaledUiAmountConfig",
+       "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.0032690125398187",
+        "newMultiplier": "1.0038023030588032",
+        "newMultiplierEffectiveTimestamp": 1794447000
+       }
+      },
+      {
+       "extension": "pausableConfig",
+       "state": {
+        "authority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+        "paused": false
+       }
+      },
+      {
+       "extension": "confidentialTransferMint",
+       "state": {
+        "auditorElgamalPubkey": null,
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "autoApproveNewAccounts": false
+       }
+      },
+      {
+       "extension": "transferHook",
+       "state": {
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "programId": null
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp",
+        "name": "Apple xStock",
+        "symbol": "AAPLx",
+        "updateAuthority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "uri": "https://xstocks-metadata.backed.fi/tokens/Solana/AAPLx/metadata.json"
+       }
+      }
+     ],
+     "freezeAuthority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+     "isInitialized": true,
+     "mintAuthority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj",
+     "supply": "15376018381877"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 678
+  },
+  "executable": false,
+  "lamports": 688958655,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 678
+ },
+ "KeGv7bsfR4MheC1CkmnAVceoApjrkvBhHYjWb67ondo": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 9,
+     "extensions": [
+      {
+       "extension": "scaledUiAmountConfig",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 1792155555
+       }
+      },
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "metadataAddress": "KeGv7bsfR4MheC1CkmnAVceoApjrkvBhHYjWb67ondo"
+       }
+      },
+      {
+       "extension": "pausableConfig",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "paused": false
+       }
+      },
+      {
+       "extension": "defaultAccountState",
+       "state": {
+        "accountState": "initialized"
+       }
+      },
+      {
+       "extension": "confidentialTransferMint",
+       "state": {
+        "auditorElgamalPubkey": null,
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "autoApproveNewAccounts": false
+       }
+      },
+      {
+       "extension": "transferHook",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "programId": null
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "KeGv7bsfR4MheC1CkmnAVceoApjrkvBhHYjWb67ondo",
+        "name": "Tesla (Ondo Tokenized)",
+        "symbol": "TSLAon",
+        "updateAuthority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "uri": "https://app.ondo.finance/api/v2/assets/TSLAon/sol_metadata.json"
+       }
+      }
+     ],
+     "freezeAuthority": "51QVCuHfL1FeNjd8BDeffCKhCcAYoULnVB3yjNhShiuK",
+     "isInitialized": true,
+     "mintAuthority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+     "supply": "1297949655956"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 648
+  },
+  "executable": false,
+  "lamports": 5400960,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 648
+ },
+ "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 8,
+     "extensions": [
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "metadataAddress": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB"
+       }
+      },
+      {
+       "extension": "permanentDelegate",
+       "state": {
+        "delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq"
+       }
+      },
+      {
+       "extension": "defaultAccountState",
+       "state": {
+        "accountState": "initialized"
+       }
+      },
+      {
+       "extension": "scaledUiAmountConfig",
+       "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+       }
+      },
+      {
+       "extension": "pausableConfig",
+       "state": {
+        "authority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+        "paused": false
+       }
+      },
+      {
+       "extension": "confidentialTransferMint",
+       "state": {
+        "auditorElgamalPubkey": null,
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "autoApproveNewAccounts": false
+       }
+      },
+      {
+       "extension": "transferHook",
+       "state": {
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "programId": null
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+        "name": "Tesla xStock",
+        "symbol": "TSLAx",
+        "updateAuthority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "uri": "https://xstocks-metadata.backed.fi/tokens/Solana/TSLAx/metadata.json"
+       }
+      }
+     ],
+     "freezeAuthority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+     "isInitialized": true,
+     "mintAuthority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj",
+     "supply": "22963266282827"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 678
+  },
+  "executable": false,
+  "lamports": 1046660928,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 678
+ },
+ "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 9,
+     "extensions": [
+      {
+       "extension": "scaledUiAmountConfig",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0028331738274692",
+        "newMultiplier": "1.0028331738274692",
+        "newMultiplierEffectiveTimestamp": 1796173444
+       }
+      },
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "metadataAddress": "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo"
+       }
+      },
+      {
+       "extension": "pausableConfig",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "paused": false
+       }
+      },
+      {
+       "extension": "defaultAccountState",
+       "state": {
+        "accountState": "initialized"
+       }
+      },
+      {
+       "extension": "confidentialTransferMint",
+       "state": {
+        "auditorElgamalPubkey": null,
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "autoApproveNewAccounts": false
+       }
+      },
+      {
+       "extension": "transferHook",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "programId": null
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo",
+        "name": "NVIDIA (Ondo Tokenized)",
+        "symbol": "NVDAon",
+        "updateAuthority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "uri": "https://app.ondo.finance/api/v2/assets/NVDAon/sol_metadata.json"
+       }
+      }
+     ],
+     "freezeAuthority": "51QVCuHfL1FeNjd8BDeffCKhCcAYoULnVB3yjNhShiuK",
+     "isInitialized": true,
+     "mintAuthority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+     "supply": "5667939615781"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 649
+  },
+  "executable": false,
+  "lamports": 5407920,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 649
+ },
+ "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 8,
+     "extensions": [
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "metadataAddress": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh"
+       }
+      },
+      {
+       "extension": "permanentDelegate",
+       "state": {
+        "delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq"
+       }
+      },
+      {
+       "extension": "defaultAccountState",
+       "state": {
+        "accountState": "initialized"
+       }
+      },
+      {
+       "extension": "scaledUiAmountConfig",
+       "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.001701196801074",
+        "newMultiplier": "1.0028200945446666",
+        "newMultiplierEffectiveTimestamp": 1796175000
+       }
+      },
+      {
+       "extension": "pausableConfig",
+       "state": {
+        "authority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+        "paused": false
+       }
+      },
+      {
+       "extension": "confidentialTransferMint",
+       "state": {
+        "auditorElgamalPubkey": null,
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "autoApproveNewAccounts": false
+       }
+      },
+      {
+       "extension": "transferHook",
+       "state": {
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "programId": null
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+        "name": "NVIDIA xStock",
+        "symbol": "NVDAx",
+        "updateAuthority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "uri": "https://xstocks-metadata.backed.fi/tokens/Solana/NVDAx/metadata.json"
+       }
+      }
+     ],
+     "freezeAuthority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+     "isInitialized": true,
+     "mintAuthority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj",
+     "supply": "52892556263801"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 679
+  },
+  "executable": false,
+  "lamports": 725748758,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 679
+ },
+ "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 8,
+     "extensions": [
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "metadataAddress": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu"
+       }
+      },
+      {
+       "extension": "permanentDelegate",
+       "state": {
+        "delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq"
+       }
+      },
+      {
+       "extension": "defaultAccountState",
+       "state": {
+        "accountState": "initialized"
+       }
+      },
+      {
+       "extension": "scaledUiAmountConfig",
+       "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+       }
+      },
+      {
+       "extension": "pausableConfig",
+       "state": {
+        "authority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+        "paused": false
+       }
+      },
+      {
+       "extension": "confidentialTransferMint",
+       "state": {
+        "auditorElgamalPubkey": null,
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "autoApproveNewAccounts": false
+       }
+      },
+      {
+       "extension": "transferHook",
+       "state": {
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "programId": null
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu",
+        "name": "Coinbase xStock",
+        "symbol": "COINx",
+        "updateAuthority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "uri": "https://xstocks-metadata.backed.fi/tokens/Solana/COINx/metadata.json"
+       }
+      }
+     ],
+     "freezeAuthority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+     "isInitialized": true,
+     "mintAuthority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj",
+     "supply": "19100377989831"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 681
+  },
+  "executable": false,
+  "lamports": 15630640,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 681
+ },
+ "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 8,
+     "extensions": [
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "metadataAddress": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1"
+       }
+      },
+      {
+       "extension": "permanentDelegate",
+       "state": {
+        "delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq"
+       }
+      },
+      {
+       "extension": "defaultAccountState",
+       "state": {
+        "accountState": "initialized"
+       }
+      },
+      {
+       "extension": "scaledUiAmountConfig",
+       "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+       }
+      },
+      {
+       "extension": "pausableConfig",
+       "state": {
+        "authority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+        "paused": false
+       }
+      },
+      {
+       "extension": "confidentialTransferMint",
+       "state": {
+        "auditorElgamalPubkey": null,
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "autoApproveNewAccounts": false
+       }
+      },
+      {
+       "extension": "transferHook",
+       "state": {
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "programId": null
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
+        "name": "Circle xStock",
+        "symbol": "CRCLx",
+        "updateAuthority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "uri": "https://xstocks-metadata.backed.fi/tokens/Solana/CRCLx/metadata.json"
+       }
+      }
+     ],
+     "freezeAuthority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+     "isInitialized": true,
+     "mintAuthority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj",
+     "supply": "111337840216439"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 679
+  },
+  "executable": false,
+  "lamports": 2477494330,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 679
+ },
+ "k18WJUULWheRkSpSquYGdNNmtuE2Vbw1hpuUi92ondo": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 9,
+     "extensions": [
+      {
+       "extension": "scaledUiAmountConfig",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0094730727840426",
+        "newMultiplier": "1.0094730727840426",
+        "newMultiplierEffectiveTimestamp": 1792155555
+       }
+      },
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "metadataAddress": "k18WJUULWheRkSpSquYGdNNmtuE2Vbw1hpuUi92ondo"
+       }
+      },
+      {
+       "extension": "pausableConfig",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "paused": false
+       }
+      },
+      {
+       "extension": "defaultAccountState",
+       "state": {
+        "accountState": "initialized"
+       }
+      },
+      {
+       "extension": "confidentialTransferMint",
+       "state": {
+        "auditorElgamalPubkey": null,
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "autoApproveNewAccounts": false
+       }
+      },
+      {
+       "extension": "transferHook",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "programId": null
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "k18WJUULWheRkSpSquYGdNNmtuE2Vbw1hpuUi92ondo",
+        "name": "SPDR S&P 500 ETF (Ondo Tokenized)",
+        "symbol": "SPYon",
+        "updateAuthority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "uri": "https://app.ondo.finance/api/v2/assets/SPYon/sol_metadata.json"
+       }
+      }
+     ],
+     "freezeAuthority": "51QVCuHfL1FeNjd8BDeffCKhCcAYoULnVB3yjNhShiuK",
+     "isInitialized": true,
+     "mintAuthority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+     "supply": "2624715237925"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 657
+  },
+  "executable": false,
+  "lamports": 5463600,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 657
+ },
+ "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 8,
+     "extensions": [
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "metadataAddress": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W"
+       }
+      },
+      {
+       "extension": "permanentDelegate",
+       "state": {
+        "delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq"
+       }
+      },
+      {
+       "extension": "defaultAccountState",
+       "state": {
+        "accountState": "initialized"
+       }
+      },
+      {
+       "extension": "scaledUiAmountConfig",
+       "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.0057321559499792",
+        "newMultiplier": "1.007474126658766",
+        "newMultiplierEffectiveTimestamp": 1793454300
+       }
+      },
+      {
+       "extension": "pausableConfig",
+       "state": {
+        "authority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+        "paused": false
+       }
+      },
+      {
+       "extension": "confidentialTransferMint",
+       "state": {
+        "auditorElgamalPubkey": null,
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "autoApproveNewAccounts": false
+       }
+      },
+      {
+       "extension": "transferHook",
+       "state": {
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "programId": null
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+        "name": "SP500 xStock",
+        "symbol": "SPYx",
+        "updateAuthority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "uri": "https://xstocks-metadata.backed.fi/tokens/Solana/SPYx/metadata.json"
+       }
+      }
+     ],
+     "freezeAuthority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+     "isInitialized": true,
+     "mintAuthority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj",
+     "supply": "9523027044402"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 676
+  },
+  "executable": false,
+  "lamports": 36662853,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 676
+ },
+ "HrYNm6jTQ71LoFphjVKBTdAE4uja7WsmLG8VxB8ondo": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 9,
+     "extensions": [
+      {
+       "extension": "scaledUiAmountConfig",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0040824301802083",
+        "newMultiplier": "1.0040824301802083",
+        "newMultiplierEffectiveTimestamp": 1789949045
+       }
+      },
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "metadataAddress": "HrYNm6jTQ71LoFphjVKBTdAE4uja7WsmLG8VxB8ondo"
+       }
+      },
+      {
+       "extension": "pausableConfig",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "paused": false
+       }
+      },
+      {
+       "extension": "defaultAccountState",
+       "state": {
+        "accountState": "initialized"
+       }
+      },
+      {
+       "extension": "confidentialTransferMint",
+       "state": {
+        "auditorElgamalPubkey": null,
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "autoApproveNewAccounts": false
+       }
+      },
+      {
+       "extension": "transferHook",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "programId": null
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "HrYNm6jTQ71LoFphjVKBTdAE4uja7WsmLG8VxB8ondo",
+        "name": "Invesco QQQ (Ondo Tokenized)",
+        "symbol": "QQQon",
+        "updateAuthority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "uri": "https://app.ondo.finance/api/v2/assets/QQQon/sol_metadata.json"
+       }
+      }
+     ],
+     "freezeAuthority": "51QVCuHfL1FeNjd8BDeffCKhCcAYoULnVB3yjNhShiuK",
+     "isInitialized": true,
+     "mintAuthority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+     "supply": "3195641612785"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 652
+  },
+  "executable": false,
+  "lamports": 5428800,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 652
+ },
+ "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 8,
+     "extensions": [
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "metadataAddress": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ"
+       }
+      },
+      {
+       "extension": "permanentDelegate",
+       "state": {
+        "delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq"
+       }
+      },
+      {
+       "extension": "defaultAccountState",
+       "state": {
+        "accountState": "initialized"
+       }
+      },
+      {
+       "extension": "scaledUiAmountConfig",
+       "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.0027250296551051",
+        "newMultiplier": "1.0034560758968376",
+        "newMultiplierEffectiveTimestamp": 1789858800
+       }
+      },
+      {
+       "extension": "pausableConfig",
+       "state": {
+        "authority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+        "paused": false
+       }
+      },
+      {
+       "extension": "confidentialTransferMint",
+       "state": {
+        "auditorElgamalPubkey": null,
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "autoApproveNewAccounts": false
+       }
+      },
+      {
+       "extension": "transferHook",
+       "state": {
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "programId": null
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
+        "name": "Nasdaq xStock",
+        "symbol": "QQQx",
+        "updateAuthority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "uri": "https://xstocks-metadata.backed.fi/tokens/Solana/QQQx/metadata.json"
+       }
+      }
+     ],
+     "freezeAuthority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+     "isInitialized": true,
+     "mintAuthority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj",
+     "supply": "8435937019209"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 677
+  },
+  "executable": false,
+  "lamports": 106602830,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 677
+ },
+ "M77ZvkZ8zW5udRbuJCbuwSwavRa7bGAZYMTwru8ondo": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 9,
+     "extensions": [
+      {
+       "extension": "scaledUiAmountConfig",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 1792155555
+       }
+      },
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "metadataAddress": "M77ZvkZ8zW5udRbuJCbuwSwavRa7bGAZYMTwru8ondo"
+       }
+      },
+      {
+       "extension": "pausableConfig",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "paused": false
+       }
+      },
+      {
+       "extension": "defaultAccountState",
+       "state": {
+        "accountState": "initialized"
+       }
+      },
+      {
+       "extension": "confidentialTransferMint",
+       "state": {
+        "auditorElgamalPubkey": null,
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "autoApproveNewAccounts": false
+       }
+      },
+      {
+       "extension": "transferHook",
+       "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "programId": null
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "M77ZvkZ8zW5udRbuJCbuwSwavRa7bGAZYMTwru8ondo",
+        "name": "iShares Gold Trust (Ondo Tokenized)",
+        "symbol": "IAUon",
+        "updateAuthority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "uri": "https://app.ondo.finance/api/v2/assets/IAUon/sol_metadata.json"
+       }
+      }
+     ],
+     "freezeAuthority": "51QVCuHfL1FeNjd8BDeffCKhCcAYoULnVB3yjNhShiuK",
+     "isInitialized": true,
+     "mintAuthority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+     "supply": "1767931957896"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 659
+  },
+  "executable": false,
+  "lamports": 5477520,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 659
+ },
+ "Xsi8u83ksBM5BgTDxVnF859vu9MreoaNqAnoawMVESg": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 8,
+     "extensions": [
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "metadataAddress": "Xsi8u83ksBM5BgTDxVnF859vu9MreoaNqAnoawMVESg"
+       }
+      },
+      {
+       "extension": "permanentDelegate",
+       "state": {
+        "delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq"
+       }
+      },
+      {
+       "extension": "defaultAccountState",
+       "state": {
+        "accountState": "initialized"
+       }
+      },
+      {
+       "extension": "scaledUiAmountConfig",
+       "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+       }
+      },
+      {
+       "extension": "pausableConfig",
+       "state": {
+        "authority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+        "paused": false
+       }
+      },
+      {
+       "extension": "confidentialTransferMint",
+       "state": {
+        "auditorElgamalPubkey": null,
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "autoApproveNewAccounts": false
+       }
+      },
+      {
+       "extension": "transferHook",
+       "state": {
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "programId": null
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "Xsi8u83ksBM5BgTDxVnF859vu9MreoaNqAnoawMVESg",
+        "name": "Xetra-Gold xStock",
+        "symbol": "4GLDx",
+        "updateAuthority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "uri": "https://xstocks-metadata.backed.fi/tokens/Solana/4GLDx/metadata.json"
+       }
+      }
+     ],
+     "freezeAuthority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+     "isInitialized": true,
+     "mintAuthority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj",
+     "supply": "2278459191672"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 683
+  },
+  "executable": false,
+  "lamports": 4119880,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 683
+ },
+ "XsEYQJtVa51Ww3y28jV1FwheMgmDj8BpxYiCPThcLWW": {
+  "data": {
+   "parsed": {
+    "info": {
+     "decimals": 8,
+     "extensions": [
+      {
+       "extension": "metadataPointer",
+       "state": {
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "metadataAddress": "XsEYQJtVa51Ww3y28jV1FwheMgmDj8BpxYiCPThcLWW"
+       }
+      },
+      {
+       "extension": "permanentDelegate",
+       "state": {
+        "delegate": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq"
+       }
+      },
+      {
+       "extension": "defaultAccountState",
+       "state": {
+        "accountState": "initialized"
+       }
+      },
+      {
+       "extension": "scaledUiAmountConfig",
+       "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.0168891167098852",
+        "newMultiplier": "1.0198276133064919",
+        "newMultiplierEffectiveTimestamp": 1796031000
+       }
+      },
+      {
+       "extension": "pausableConfig",
+       "state": {
+        "authority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+        "paused": false
+       }
+      },
+      {
+       "extension": "confidentialTransferMint",
+       "state": {
+        "auditorElgamalPubkey": null,
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "autoApproveNewAccounts": false
+       }
+      },
+      {
+       "extension": "transferHook",
+       "state": {
+        "authority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "programId": null
+       }
+      },
+      {
+       "extension": "tokenMetadata",
+       "state": {
+        "additionalMetadata": [],
+        "mint": "XsEYQJtVa51Ww3y28jV1FwheMgmDj8BpxYiCPThcLWW",
+        "name": "Janus Henderson AAA CLO xStock",
+        "symbol": "JAAAx",
+        "updateAuthority": "5aMNNLQJwAEeoemTEMkv5NVjqKwvvefRYCQ5Z67HFvEq",
+        "uri": "https://xstocks-metadata.backed.fi/tokens/Solana/JAAAx/metadata.json"
+       }
+      }
+     ],
+     "freezeAuthority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+     "isInitialized": true,
+     "mintAuthority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj",
+     "supply": "39415123877703"
+    },
+    "type": "mint"
+   },
+   "program": "spl-token-2022",
+   "space": 696
+  },
+  "executable": false,
+  "lamports": 5735040,
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "rentEpoch": 18446744073709551615,
+  "space": 696
+ }
+}
